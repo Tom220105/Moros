@@ -6,7 +6,7 @@ Moros ist ein Rollenspiel für Windows mit Helden aus Glas, Karten und einer Kam
 
 1. Lade [Moros-Setup.exe](https://github.com/Tom220105/Moros/raw/main/Moros-Setup.exe) herunter und öffne die Datei.
 2. Windows zeigt vielleicht einen blauen Hinweis, weil das Programm noch neu ist. Klick auf "Weitere Informationen" und dann auf "Trotzdem ausführen".
-3. Erstelle im Launcher ein Konto und drück auf Installieren. Das Spiel ist ungefähr 0,8 GB groß.
+3. Erstelle im Launcher ein Konto und drück auf Installieren. Das Spiel ist ungefähr 1 GB groß.
 
 Neue Versionen lädt der Launcher danach selbst.
 
